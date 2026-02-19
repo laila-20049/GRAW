@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grew Pentagrils Morocco – Ultra Royale</title>
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body { font-family:'Poppins', sans-serif; background-color:#fdfaf5; }
+h1,h2,h3 { font-family:'Playfair Display', serif; }
+.gold-gradient { background: linear-gradient(135deg,#e6c77a,#c6a75e,#b89345); }
+.glass { background: rgba(255,255,255,0.1); backdrop-filter: blur(12px); border-radius: 1rem; }
+.fade-in { opacity:0; transform:translateY(40px); transition:all 1s ease; }
+.fade-in.show { opacity:1; transform:translateY(0); }
+</style>
+</head>
+<body class="scroll-smooth">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-[#c6a75e]">Grew Pentagrils Morocco</h1>
+    <div class="hidden md:flex space-x-8 font-medium">
+      <a href="#home" class="hover:text-[#c6a75e]">Home</a>
+      <a href="#about" class="hover:text-[#c6a75e]">About</a>
+      <a href="#services" class="hover:text-[#c6a75e]">Services</a>
+      <a href="#gallery" class="hover:text-[#c6a75e]">Gallery</a>
+      <a href="#menu" class="hover:text-[#c6a75e]">Menu</a>
+      <a href="#contact" class="hover:text-[#c6a75e]">Contact</a>
+    </div>
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
+    <a href="#home" class="block py-2">Home</a>
+    <a href="#about" class="block py-2">About</a>
+    <a href="#services" class="block py-2">Services</a>
+    <a href="#gallery" class="block py-2">Gallery</a>
+    <a href="#menu" class="block py-2">Menu</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="h-screen flex items-center justify-center text-center bg-cover bg-center relative"
+style="background-image:url('https://images.unsplash.com/photo-1603075744040-9bb97c6d6ee6');">
+  <div class="absolute inset-0 bg-black/50"></div>
+  <div class="relative text-white max-w-3xl px-6 fade-in">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Crafting Royal & Unforgettable Experiences</h1>
+    <p class="mb-8 text-lg">Luxury events & celebrations with Dubai-level elegance and Moroccan charm.</p>
+    <a href="#contact" class="gold-gradient px-8 py-3 rounded-full text-white font-medium hover:scale-105 transition">Book Your Event</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+  <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" class="rounded-3xl shadow-xl fade-in">
+  <div class="fade-in">
+    <h2 class="text-3xl font-bold text-[#c6a75e] mb-6">About Our Brand</h2>
+    <p class="leading-relaxed mb-6">
+      We specialize in ultra-luxury weddings, VIP birthdays, Ramadan & Eid events, and corporate galas. Combining Moroccan elegance with Dubai-level opulence to create unforgettable celebrations.
+    </p>
+    <p class="text-[#c6a75e] font-semibold">Excellence • Prestige • Creativity • Perfection • Professionalism</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-[#c6a75e] mb-14 fade-in">Our Premium Services</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition bg-[#fdfaf5] fade-in">
+        <h3 class="text-xl font-bold mb-4">Royal Weddings</h3>
+        <p>Full wedding planning with luxurious Moroccan and Dubai-style decor.</p>
+      </div>
+      <div class="p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition bg-[#fdfaf5] fade-in">
+        <h3 class="text-xl font-bold mb-4">Luxury Birthdays</h3>
+        <p>Creative and unforgettable birthday celebrations for VIP clients.</p>
+      </div>
+      <div class="p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition bg-[#fdfaf5] fade-in">
+        <h3 class="text-xl font-bold mb-4">Ramadan & Eid Events</h3>
+        <p>Elegant gatherings with refined Moroccan ambiance and decor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-24 max-w-6xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-[#c6a75e] text-center mb-14 fade-in">Gallery</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    <img src="https://images.unsplash.com/photo-1528279021670-1e3b271eac55" class="rounded-2xl hover:scale-105 transition fade-in">
+    <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde" class="rounded-2xl hover:scale-105 transition fade-in">
+    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30" class="rounded-2xl hover:scale-105 transition fade-in">
+  </div>
+</section>
+
+<!-- MENU / CATERING -->
+<section id="menu" class="py-24 max-w-6xl mx-auto px-6 bg-[#f8f4ed]">
+  <h2 class="text-3xl font-bold text-[#c6a75e] text-center mb-14 fade-in">Luxury Menu & Catering</h2>
+  <div class="grid md:grid-cols-3 gap-10">
+    <div class="rounded-2xl shadow-lg overflow-hidden fade-in hover:scale-105 transition">
+      <img src="https://images.unsplash.com/photo-1603075744040-9bb97c6d6ee6" alt="Lamb Tagine" class="w-full h-48 object-cover">
+      <div class="p-6 bg-white">
+        <h3 class="font-bold mb-2">Lamb Tagine</h3>
+        <p>Elegant Moroccan lamb tagine in refined presentation.</p>
+      </div>
+    </div>
+    <div class="rounded-2xl shadow-lg overflow-hidden fade-in hover:scale-105 transition">
+      <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb47" alt="Couscous Royal" class="w-full h-48 object-cover">
+      <div class="p-6 bg-white">
+        <h3 class="font-bold mb-2">Royal Couscous</h3>
+        <p>Premium couscous platter arranged elegantly.</p>
+      </div>
+    </div>
+    <div class="rounded-2xl shadow-lg overflow-hidden fade-in hover:scale-105 transition">
+      <img src="https://images.unsplash.com/photo-1572441711261-044c1dc9f8d7" alt="Mini Pastilla" class="w-full h-48 object-cover">
+      <div class="p-6 bg-white">
+        <h3 class="font-bold mb-2">Mini Pastilla</h3>
+        <p>Traditional Moroccan pastilla with royal styling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-24 text-center">
+  <h2 class="text-3xl font-bold text-[#c6a75e] mb-12 fade-in">Client Testimonials</h2>
+  <div id="testimonial" class="max-w-2xl mx-auto text-lg italic fade-in">
+    “Absolutely stunning decoration and perfect organization!”
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 max-w-5xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-[#c6a75e] text-center mb-12 fade-in">Contact Us</h2>
+  <form id="contactForm" class="space-y-6 fade-in">
+    <input type="text" placeholder="Full Name" class="w-full p-4 rounded-xl border focus:outline-none focus:ring-2 focus:ring-[#c6a75e]" required>
+    <input type="email" placeholder="Email Address" class="w-full p-4 rounded-xl border focus:outline-none focus:ring-2 focus:ring-[#c6a75e]" required>
+    <input type="tel" placeholder="Phone Number" class="w-full p-4 rounded-xl border focus:outline-none focus:ring-2 focus:ring-[#c6a75e]" required>
+    <textarea rows="4" placeholder="Your Message" class="w-full p-4 rounded-xl border focus:outline-none focus:ring-2 focus:ring-[#c6a75e]" required></textarea>
+    <button type="submit" class="w-full gold-gradient text-white py-4 rounded-xl font-semibold hover:scale-105 transition">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="gold-gradient text-white text-center py-8">
+  <p>© 2026 Grew Pentagrils Morocco — All Rights Reserved</p>
+</footer>
+
+<!-- JS -->
+<script>
+document.getElementById('menu-btn').onclick = function(){
+  document.getElementById('mobile-menu').classList.toggle('hidden');
+}
+
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.2 };
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+  entries.forEach(entry => {
+    if(!entry.isIntersecting) return;
+    entry.target.classList.add('show');
+    observer.unobserve(entry.target);
+  });
+}, appearOptions);
+faders.forEach(fader => appearOnScroll.observe(fader));
+
+const testimonials = [
+  "Absolutely stunning decoration and perfect organization!",
+  "Luxury and elegance beyond expectations!",
+  "Professional team with Dubai-level styling!"
+];
+let i = 0;
+setInterval(() => {
+  i = (i + 1) % testimonials.length;
+  document.getElementById('testimonial').innerText = testimonials[i];
+}, 4000);
+
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert("Thank you! We will contact you soon.");
+  this.reset();
+});
+</script>
+
+</body>
+</html>
